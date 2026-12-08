@@ -4,7 +4,6 @@ import { getSupabaseAdmin } from '@/lib/server/supabase';
 import { assertConversationAccess } from '@/lib/server/conversations';
 import { getWorkspaceId } from '@/lib/server/workspace';
 
-export const runtime = 'nodejs';
 const MAX_FILE_SIZE = 50 * 1024 * 1024;
 type Params = { params: Promise<{ id: string }> };
 export async function POST(request: Request, { params }: Params) {

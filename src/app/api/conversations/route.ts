@@ -2,7 +2,6 @@ import { NextResponse } from 'next/server';
 import { getSupabaseAdmin } from '@/lib/server/supabase';
 import { getWorkspaceId } from '@/lib/server/workspace';
 
-export const runtime = 'nodejs';
 
 export async function GET() {
   try {

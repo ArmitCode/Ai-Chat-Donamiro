@@ -3,7 +3,6 @@ import { getSupabaseAdmin } from '@/lib/server/supabase';
 import { assertConversationAccess, estimateTokens } from '@/lib/server/conversations';
 import { getWorkspaceId } from '@/lib/server/workspace';
 
-export const runtime = 'nodejs';
 type Params = { params: Promise<{ id: string }> };
 export async function POST(_request: Request, { params }: Params) {
   try {
